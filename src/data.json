@@ -1,0 +1,115 @@
+{
+  "prophecies": [
+    [
+      "O servo sofredor",
+      "Isaías 53",
+      "1 Pedro 2:22-25; Atos 8:32-35",
+      "Cumprimento interpretado explicitamente",
+      "O Novo Testamento aplica a imagem do servo sofredor a Jesus."
+    ],
+    [
+      "Belém",
+      "Miqueias 5:2",
+      "Mateus 2:1-6",
+      "Cumprimento explícito",
+      "Mateus relaciona o nascimento do Messias à profecia sobre Belém."
+    ],
+    [
+      "O justo sofredor",
+      "Salmo 22",
+      "Mateus 27:35,46",
+      "Conexão textual e tipológica",
+      "O relato da crucificação evoca o salmo de lamento."
+    ],
+    [
+      "O rei humilde",
+      "Zacarias 9:9",
+      "Mateus 21:1-11",
+      "Cumprimento explícito",
+      "Mateus identifica a entrada de Jesus em Jerusalém com a profecia."
+    ],
+    [
+      "O Espírito derramado",
+      "Joel 2:28-32",
+      "Atos 2:16-21",
+      "Cumprimento explícito",
+      "Pedro cita Joel para explicar o Pentecostes."
+    ]
+  ],
+  "events": [
+    [
+      "Sete igrejas",
+      "Apocalipse 2–3",
+      "Mensagens a comunidades históricas da Ásia."
+    ],
+    [
+      "Sete selos",
+      "Apocalipse 6–8:1",
+      "Visões de juízo e esperança."
+    ],
+    [
+      "Sete trombetas",
+      "Apocalipse 8–11",
+      "Sinais de juízo e advertência."
+    ],
+    [
+      "Grande tribulação",
+      "Apocalipse 7:14; Mateus 24:21",
+      "Sofrimento e perseverança dos fiéis."
+    ],
+    [
+      "Duas testemunhas",
+      "Apocalipse 11:3-13",
+      "Testemunho profético e oposição."
+    ],
+    [
+      "Anticristo e besta",
+      "1 João 2:18; Apocalipse 13",
+      "A associação entre estas figuras é uma interpretação teológica."
+    ],
+    [
+      "Marca da besta",
+      "Apocalipse 13:16-18",
+      "Sinal de lealdade à besta no contexto da visão."
+    ],
+    [
+      "Sete taças",
+      "Apocalipse 15–16",
+      "Visões da consumação do juízo."
+    ],
+    [
+      "Armagedom",
+      "Apocalipse 16:16",
+      "Reunião dos reis para o conflito."
+    ],
+    [
+      "Segunda vinda",
+      "Apocalipse 19:11-21",
+      "Visão do cavaleiro vitorioso."
+    ],
+    [
+      "Milênio",
+      "Apocalipse 20:1-6",
+      "O significado e a sequência dos mil anos são debatidos."
+    ],
+    [
+      "Juízo final",
+      "Apocalipse 20:11-15",
+      "Visão do grande trono branco."
+    ],
+    [
+      "Nova Jerusalém",
+      "Apocalipse 21–22",
+      "Esperança da nova criação."
+    ]
+  ],
+  "views": {
+    "Pré-tribulacionismo": "Defende o arrebatamento antes da tribulação.",
+    "Meso-tribulacionismo": "Situa o arrebatamento aproximadamente no meio da tribulação.",
+    "Pós-tribulacionismo": "Relaciona o arrebatamento à volta de Cristo após a tribulação.",
+    "Futurismo": "Entende grande parte das visões como acontecimentos ainda futuros.",
+    "Historicismo": "Interpreta as visões em relação ao desenvolvimento da história da Igreja.",
+    "Preterismo": "Relaciona muitas visões ao contexto do primeiro século; há variantes.",
+    "Idealismo": "Enfatiza padrões simbólicos recorrentes de conflito, juízo e esperança."
+  }
+}
