@@ -23,7 +23,7 @@
     "autoprefixer": "^10.4.20",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
-    "@types/three": "^0.170.0",
+    "@types/three": "^0.187.0",
     "fflate": "^0.8.2"
   }
 }
