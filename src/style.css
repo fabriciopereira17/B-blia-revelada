@@ -29,3 +29,25 @@ button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible{
 
 /* Estudos avançados */
 .scripture-graph{display:block;width:100%;max-width:680px;margin:auto}.academic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}.academic-editor{display:grid;gap:12px}.academic-editor label{display:grid;gap:6px}.academic-editor input,.academic-editor textarea,#mapa-conexoes select{background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:12px;width:100%;font:inherit}.academic-print{display:none}.academic-print p{white-space:pre-wrap;overflow-wrap:anywhere}@media print{body:has(main[data-page="academico"]) header,body:has(main[data-page="academico"]) footer,body:has(main[data-page="academico"]) .academic-editor,body:has(main[data-page="academico"]) .academic-guidance,body:has(main[data-page="academico"]) #academico>small,body:has(main[data-page="academico"]) #academico>h2,body:has(main[data-page="academico"]) #academico>p{display:none!important}main[data-page="academico"]{background:white!important;color:black!important}main[data-page="academico"] .academic-print{display:block!important;background:white!important;color:black!important;border:0!important}main[data-page="academico"] .academic-print h2,main[data-page="academico"] .academic-print h3,main[data-page="academico"] .academic-print p{color:black!important}main[data-page="academico"] .academic-print div{break-inside:avoid}}
+
+/* Alinhamento responsivo: margens simétricas e navegação sem deslocamento lateral. */
+#root{width:100%;min-width:0}
+header{width:100%;display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;gap:12px;padding-inline:clamp(14px,3vw,32px);text-align:center}
+header .brand{justify-content:center;max-width:100%;margin-inline:auto}
+header nav{width:100%;max-width:1100px;justify-content:center;align-items:center;margin-inline:auto;gap:8px!important}
+header nav>div{min-width:0}
+header nav>div>button{white-space:normal;max-width:100%;min-height:42px}
+header nav>div>div{text-align:left}
+header>div:last-child{justify-content:center;margin-inline:auto;min-width:0}
+.section-pages{width:100%;min-width:0;margin-inline:auto}
+.section-pages>section,.quick-links{width:100%;max-width:1100px;margin-inline:auto;padding-inline:clamp(14px,3vw,32px);min-width:0}
+.section-pages>section>h2,.section-pages>section>small,.quick-links>h2{text-align:center;display:block}
+.section-pages>section>p:first-of-type{text-align:center;max-width:800px;margin-inline:auto}
+.section-pages>section>.views,.quick-links>.views{justify-content:center}
+.section-pages article,.section-pages aside,.section-pages .cards,.academic-grid,.academic-editor{min-width:0;max-width:100%}
+.section-pages input,.section-pages textarea,.section-pages select{min-width:0;max-width:100%}
+.scripture-graph{width:100%;height:auto;aspect-ratio:400 / 260;max-width:680px;margin:0 auto;overflow:visible}
+.section-pages>.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);text-align:center;gap:24px}
+.section-pages>.hero .hero-copy{min-width:0}
+.section-pages>.hero .book{width:100%;max-width:340px;justify-self:center;margin-inline:auto}
+@media(max-width:680px){header{gap:9px;padding:12px 14px}header nav{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));max-width:480px;gap:6px!important;align-items:stretch}header nav>div>button{width:100%;min-height:44px;padding:6px 4px;font-size:12px;line-height:1.25}header nav>div>div{max-width:min(260px,calc(100vw - 32px))!important;min-width:155px!important;left:0!important;right:auto!important}header nav>div:nth-child(3n+2)>div{left:50%!important;right:auto!important;transform:translateX(-50%)}header nav>div:nth-child(3n)>div{left:auto!important;right:0!important}header>div:last-child>span{max-width:210px!important}.section-pages>.hero{grid-template-columns:minmax(0,1fr);padding:24px 14px}.section-pages>.hero .book{max-width:180px}.section-pages .cards,.academic-grid{grid-template-columns:minmax(0,1fr)}.section-pages .views{gap:6px}.section-pages .views button{max-width:100%;white-space:normal}.reader-controls select{flex:1 1 110px}.scripture-graph{overflow:hidden}}
