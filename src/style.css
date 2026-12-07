@@ -56,3 +56,14 @@ header>div:last-child{justify-content:center;margin-inline:auto;min-width:0}
 
 /* Marcações pessoais */
 .highlight-picker{padding:8px 0}.highlight-dot{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:middle}.highlight-card{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:8px 0}.highlight-card button{margin-left:auto}.highlight-picker button{font-size:13px}.highlight-picker .views{justify-content:flex-start}
+
+/* Impressão de um estudo selecionado, sem menus e controles. */
+@media print{
+  body:has(main[data-page="conexoes"]){background:#fff!important;color:#17212b!important;color-scheme:light}
+  body:has(main[data-page="conexoes"]) header,body:has(main[data-page="conexoes"]) footer,#conexoes>.search,#conexoes>label,#conexoes button,#conexoes .pdf-actions,#conexoes article>a{display:none!important}
+  main[data-page="conexoes"],#conexoes,#conexoes article{background:#fff!important;color:#17212b!important;max-width:none!important;width:100%!important;margin:0!important;padding:0!important;border:0!important;box-shadow:none!important;overflow:visible!important}
+  #conexoes p,#conexoes h3,#conexoes h4,#conexoes h5,#conexoes small,#conexoes strong{color:#17212b!important}
+  #conexoes .connection{background:none!important}
+  #conexoes h3,#conexoes h4,#conexoes h5{break-after:avoid}
+  #conexoes p{orphans:3;widows:3}
+}
