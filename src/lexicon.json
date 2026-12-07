@@ -528,5 +528,115 @@
         5
       ]
     ]
+  ],
+  [
+    "Hebraico",
+    "H216",
+    "אוֹר",
+    "or",
+    "luz; claridade",
+    "Em Gênesis 1:3, designa a luz que surge por ordem divina. Em outros contextos, pode figurar orientação e esperança.",
+    [
+      [
+        "GEN",
+        1,
+        3
+      ],
+      [
+        "PSA",
+        27,
+        1
+      ],
+      [
+        "PRO",
+        6,
+        23
+      ]
+    ]
+  ],
+  [
+    "Grego",
+    "G25",
+    "ἀγαπάω",
+    "agapaō",
+    "amar; estimar",
+    "Em João 3:16, o verbo descreve o amor de Deus pelo mundo, expresso na entrega do Filho. O contexto determina as nuances do verbo.",
+    [
+      [
+        "JHN",
+        3,
+        16
+      ],
+      [
+        "1JN",
+        4,
+        19
+      ]
+    ]
+  ],
+  [
+    "Grego",
+    "G2889",
+    "κόσμος",
+    "kosmos",
+    "mundo; ordem",
+    "Em João 3:16, o mundo é objeto do amor de Deus. O termo tem sentidos distintos conforme o contexto, inclusive a humanidade e a ordem do mundo.",
+    [
+      [
+        "JHN",
+        3,
+        16
+      ],
+      [
+        "JHN",
+        1,
+        10
+      ]
+    ]
+  ],
+  [
+    "Grego",
+    "G4100",
+    "πιστεύω",
+    "pisteuō",
+    "crer; confiar",
+    "Em João 3:16, a forma participial descreve aquele que crê no Filho; o verbo pode expressar crença ou confiança segundo o contexto.",
+    [
+      [
+        "JHN",
+        3,
+        16
+      ],
+      [
+        "JHN",
+        20,
+        31
+      ]
+    ]
+  ],
+  [
+    "Grego",
+    "G2222",
+    "ζωή",
+    "zōē",
+    "vida",
+    "Em João 3:16, acompanha o adjetivo eterno. No Evangelho de João, o tema da vida está ligado à pessoa e missão de Jesus.",
+    [
+      [
+        "JHN",
+        3,
+        16
+      ],
+      [
+        "JHN",
+        1,
+        4
+      ],
+      [
+        "JHN",
+        14,
+        6
+      ]
+    ]
   ]
 ]
