@@ -1,5 +1,5 @@
 import React,{useState} from 'react';import {ReferenceLinks} from './reference-links';
-const links=[
+export const links=[
 ['Luz e criação','Gênesis 1:3','2 Coríntios 4:6','Paulo retoma a linguagem da luz para descrever a iluminação do conhecimento de Deus.'],
 ['O Verbo encarnado','João 1:14','Êxodo 40:34; Filipenses 2:6–8','Paralelos temáticos entre presença divina e encarnação.'],
 ['Amor e vida','João 3:16','Romanos 5:8; 1 João 4:9–10','O envio do Filho expressa o amor de Deus.'],
