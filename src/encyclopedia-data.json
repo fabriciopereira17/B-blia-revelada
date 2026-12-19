@@ -1,0 +1,812 @@
+[
+  {
+    "id": "abraao",
+    "category": "Personagens bíblicos",
+    "title": "Abraão",
+    "refs": "Gênesis 12:1–9; Gênesis 15:1–21; Romanos 4:1–25",
+    "context": "O chamado de Abrão inicia uma narrativa de promessa: terra, descendência e bênção para as famílias da terra. A esterilidade de Sara e as demoras da promessa evidenciam a dependência da iniciativa divina.",
+    "study": "Gênesis 15 relaciona confiança e justiça; Paulo retoma esse episódio para discutir a justificação dos gentios pela fé. A aliança não elimina a fragilidade de Abraão, como se vê no episódio de Agar. Leia também Gálatas 3 e Hebreus 11 para distinguir promessa, fé e obediência."
+  },
+  {
+    "id": "sara",
+    "category": "Personagens bíblicos",
+    "title": "Sara",
+    "refs": "Gênesis 16:1–16; Gênesis 18:9–15; Hebreus 11:11–12",
+    "context": "Sara participa da história patriarcal e experimenta a tensão entre a promessa de descendência e a impossibilidade aparente de ter filhos. Seu riso diante do anúncio divino revela essa tensão humana.",
+    "study": "O nascimento de Isaque introduz uma reversão inesperada. O conflito com Agar mostra também o sofrimento produzido por decisões humanas dentro da casa patriarcal. Hebreus recorda Sara no contexto da perseverança pela fé."
+  },
+  {
+    "id": "isaque",
+    "category": "Personagens bíblicos",
+    "title": "Isaque",
+    "refs": "Gênesis 22:1–19; Gênesis 26:1–25; Hebreus 11:17–20",
+    "context": "Filho prometido a Abraão e Sara, Isaque liga a geração patriarcal anterior à história de Jacó e Esaú. Sua narrativa inclui a prova no monte, a disputa por poços e a renovação da promessa.",
+    "study": "Em Gênesis 22, Deus provê um substituto; leituras cristãs encontram analogias com sacrifício e redenção, sem confundir a narrativa com uma profecia explícita de todos os detalhes da crucificação. Hebreus interpreta a disposição de Abraão em termos de esperança."
+  },
+  {
+    "id": "jaco",
+    "category": "Personagens bíblicos",
+    "title": "Jacó",
+    "refs": "Gênesis 28:10–22; Gênesis 32:22–32; Gênesis 49:1–28",
+    "context": "Jacó recebe a promessa patriarcal e enfrenta conflitos familiares, deslocamentos e o retorno à sua terra. Em Peniel, a luta noturna marca a mudança de seu nome para Israel.",
+    "study": "A história não idealiza o patriarca: inclui engano, medo e reconciliação. A experiência de Betel associa presença divina e promessa. João 1:51 evoca a imagem da escada, reapresentando o acesso entre céu e terra em relação a Jesus."
+  },
+  {
+    "id": "jose-do-egito",
+    "category": "Personagens bíblicos",
+    "title": "José do Egito",
+    "refs": "Gênesis 37:1–36; Gênesis 45:1–15; Gênesis 50:15–21",
+    "context": "Vendido pelos irmãos, José passa da servidão e prisão a uma função de autoridade no Egito. A história explica como a família de Jacó chega ao país que será cenário do Êxodo.",
+    "study": "O reencontro com os irmãos distingue a responsabilidade por seus atos e a capacidade divina de conduzir a história a um desfecho de preservação. A narrativa não diz que a injustiça foi boa; mostra reconciliação possível apesar do mal praticado."
+  },
+  {
+    "id": "moises",
+    "category": "Personagens bíblicos",
+    "title": "Moisés",
+    "refs": "Êxodo 3:1–22; Êxodo 19:1–25; Deuteronômio 34:1–12",
+    "context": "Moisés é chamado para confrontar a opressão de Israel e conduzir o povo à liberdade. O Sinai transforma a experiência de libertação em uma relação de aliança com mandamentos e responsabilidades.",
+    "study": "O profeta atua como mediador, intercessor e legislador. O Novo Testamento estabelece comparações entre Moisés e Cristo, especialmente em Hebreus 3. A comparação valoriza a missão de Moisés, sem tornar idênticas as duas figuras."
+  },
+  {
+    "id": "miria",
+    "category": "Personagens bíblicos",
+    "title": "Miriã",
+    "refs": "Êxodo 15:20–21; Números 12:1–16; Miqueias 6:4",
+    "context": "Miriã aparece como profetisa e figura de liderança na geração do Êxodo. Seu cântico celebra a libertação, associando música e memória comunitária.",
+    "study": "A narrativa de Números 12 registra conflito de autoridade com Moisés e Arão. Miqueias a cita entre os enviados por Deus. Ler os três textos juntos evita reduzir sua participação tanto a um conflito isolado quanto a uma imagem sem dificuldades."
+  },
+  {
+    "id": "arao",
+    "category": "Personagens bíblicos",
+    "title": "Arão",
+    "refs": "Êxodo 28:1–43; Êxodo 32:1–35; Levítico 16:1–34",
+    "context": "Arão é apresentado como irmão de Moisés, porta-voz e sacerdote. As vestes e ritos sacerdotais simbolizam a responsabilidade de representar o povo diante de Deus.",
+    "study": "Seu envolvimento no episódio do bezerro de ouro mostra que o exercício de um cargo sagrado não garante fidelidade. Levítico 16 descreve o rito anual de expiação; Hebreus 9 compara esse sistema com a obra sacerdotal de Cristo."
+  },
+  {
+    "id": "josue",
+    "category": "Personagens bíblicos",
+    "title": "Josué",
+    "refs": "Josué 1:1–9; Josué 24:1–28; Hebreus 4:1–11",
+    "context": "Josué sucede Moisés e lidera Israel durante a entrada em Canaã, segundo a narrativa bíblica. O livro enfatiza a continuidade da promessa e a exigência de fidelidade à aliança.",
+    "study": "O discurso de Siquém recorda a história anterior e chama o povo a uma decisão de serviço. Os relatos de guerra demandam atenção ao gênero literário, ao contexto antigo e às questões éticas. Hebreus 4 distingue o descanso associado à terra de uma esperança mais ampla."
+  },
+  {
+    "id": "debora",
+    "category": "Personagens bíblicos",
+    "title": "Débora",
+    "refs": "Juízes 4:1–24; Juízes 5:1–31",
+    "context": "Débora é descrita como profetisa e juíza, consultada pelos israelitas. Em colaboração com Baraque, ocupa papel decisivo no relato da libertação contra a opressão cananeia.",
+    "study": "Juízes 4 oferece uma narrativa e Juízes 5 um poema de vitória. O contraste entre os gêneros ajuda a perceber como Israel preservava acontecimentos na memória. A presença de Débora e Jael desafia leituras que ignoram a iniciativa das mulheres no livro."
+  },
+  {
+    "id": "rute",
+    "category": "Personagens bíblicos",
+    "title": "Rute",
+    "refs": "Rute 1:1–22; Rute 4:1–22; Mateus 1:5",
+    "context": "Rute, moabita, acompanha Noemi até Belém depois da perda de seus maridos. O livro situa ações de solidariedade e fidelidade em um cenário de vulnerabilidade econômica e familiar.",
+    "study": "Boaz assume responsabilidades de resgate dentro das relações de parentesco. O relato termina com a genealogia de Davi, e Mateus inclui Rute na genealogia de Jesus. A inclusão de uma estrangeira amplia a reflexão sobre pertencimento, acolhimento e promessa."
+  },
+  {
+    "id": "samuel",
+    "category": "Personagens bíblicos",
+    "title": "Samuel",
+    "refs": "1 Samuel 3:1–21; 1 Samuel 8:1–22; 1 Samuel 16:1–13",
+    "context": "Samuel cresce no ambiente do santuário de Siló e é chamado como profeta. Sua atuação marca a transição entre o período dos juízes e a monarquia israelita.",
+    "study": "A instituição da realeza é ambivalente: responde à demanda do povo, mas apresenta perigos de exploração do poder. Samuel unge Saul e depois Davi. A narrativa subordina a autoridade política à responsabilidade diante de Deus."
+  },
+  {
+    "id": "davi",
+    "category": "Personagens bíblicos",
+    "title": "Davi",
+    "refs": "1 Samuel 16:1–13; 2 Samuel 7:1–29; Salmos 51:1–19; Lucas 1:32–33",
+    "context": "Davi é apresentado como pastor, músico, líder e rei. A promessa de uma casa duradoura em 2 Samuel 7 torna-se fundamental para a esperança messiânica.",
+    "study": "Os relatos também expõem abusos graves no reinado, especialmente em 2 Samuel 11–12. O arrependimento não elimina consequências. Lucas relaciona Jesus à promessa davídica, enquanto os Salmos oferecem linguagem de louvor, conflito e confissão."
+  },
+  {
+    "id": "salomao",
+    "category": "Personagens bíblicos",
+    "title": "Salomão",
+    "refs": "1 Reis 3:1–28; 1 Reis 8:22–61; 1 Reis 11:1–13",
+    "context": "Salomão recebe destaque por sua sabedoria, administração e construção do templo. A dedicação do santuário reconhece que Deus não pode ser contido por uma construção humana.",
+    "study": "O fim de seu reinado contrasta o ideal de sabedoria com compromissos religiosos e problemas do poder. A ruptura posterior do reino demonstra que prosperidade e estabilidade política não equivalem automaticamente à fidelidade."
+  },
+  {
+    "id": "elias",
+    "category": "Personagens bíblicos",
+    "title": "Elias",
+    "refs": "1 Reis 17:1–24; 1 Reis 18:20–46; 1 Reis 19:1–18",
+    "context": "Elias atua durante o reinado de Acabe e confronta a promoção do culto a Baal. Seu ministério inclui sinais, denúncia religiosa e cuidado em meio à escassez.",
+    "study": "Após o Carmelo, o profeta experimenta medo e isolamento. A experiência de Horebe mostra que presença divina não se reduz a manifestações espetaculares. Tiago 5 o recorda como exemplo de oração de uma pessoa sujeita às mesmas fragilidades humanas."
+  },
+  {
+    "id": "isaias",
+    "category": "Personagens bíblicos",
+    "title": "Isaías",
+    "refs": "Isaías 6:1–13; Isaías 40:1–11; Isaías 52:13–15; Atos 8:26–35",
+    "context": "O livro de Isaías reúne oráculos de juízo, esperança e restauração, relacionados a diferentes horizontes históricos. A visão do capítulo 6 fundamenta a vocação profética na santidade divina.",
+    "study": "Os cânticos do servo possuem interpretações diversas sobre sua identidade e função. Atos 8 registra uma leitura cristológica do servo sofredor. O estudo deve considerar primeiro a função da passagem dentro do livro e depois sua recepção cristã."
+  },
+  {
+    "id": "daniel",
+    "category": "Personagens bíblicos",
+    "title": "Daniel",
+    "refs": "Daniel 1:1–21; Daniel 7:1–28; Daniel 9:24–27",
+    "context": "Daniel é retratado como judeu vivendo sob poderes imperiais estrangeiros. As histórias de fidelidade e as visões simbólicas oferecem resistência à pretensão de autoridade absoluta dos impérios.",
+    "study": "As visões usam animais, períodos e imagens celestes para abordar conflito e esperança. Há divergências sobre a composição e o horizonte histórico do livro. O Novo Testamento retoma a imagem do Filho do Homem em relação a Jesus."
+  },
+  {
+    "id": "maria-mae-de-jesus",
+    "category": "Personagens bíblicos",
+    "title": "Maria, mãe de Jesus",
+    "refs": "Lucas 1:26–56; João 2:1–11; João 19:25–27",
+    "context": "Maria recebe o anúncio do nascimento de Jesus e responde em confiança. O cântico conhecido como Magnificat celebra a misericórdia divina e a reversão das hierarquias humanas.",
+    "study": "Sua presença atravessa a infância, o ministério e a morte de Jesus. As tradições cristãs divergem quanto a doutrinas marianas posteriores; é importante distinguir o testemunho dos Evangelhos das formulações confessionais."
+  },
+  {
+    "id": "pedro",
+    "category": "Personagens bíblicos",
+    "title": "Pedro",
+    "refs": "Mateus 16:13–23; Lucas 22:54–62; João 21:15–19; Atos 2:14–41",
+    "context": "Simão Pedro figura entre os primeiros discípulos e assume destaque nas narrativas de confissão, falha e restauração. A negação de Jesus contrasta com suas declarações anteriores de coragem.",
+    "study": "João 21 apresenta sua reabilitação em linguagem de amor e cuidado do rebanho. Atos o mostra como testemunha da ressurreição. A interpretação de sua autoridade em Mateus 16 é um ponto de divergência entre tradições católicas, ortodoxas e protestantes."
+  },
+  {
+    "id": "paulo",
+    "category": "Personagens bíblicos",
+    "title": "Paulo",
+    "refs": "Atos 9:1–31; Romanos 3:21–31; Gálatas 2:11–21; Filipenses 3:4–14",
+    "context": "Paulo passa de perseguidor do movimento cristão a proclamador de Jesus. Suas viagens e cartas participam da expansão das comunidades entre judeus e gentios.",
+    "study": "Seus escritos discutem a relação entre lei, graça, fé, Israel e vida comunitária. É necessário ler cada carta como resposta a circunstâncias concretas; Romanos e Gálatas não oferecem respostas isoladas de suas respectivas argumentações."
+  },
+  {
+    "id": "jerusalem",
+    "category": "Lugares bíblicos",
+    "title": "Jerusalém",
+    "refs": "2 Samuel 5:6–10; Salmos 122:1–9; Lucas 19:41–44; Apocalipse 21:1–4",
+    "context": "Jerusalém torna-se centro monárquico e cultual na narrativa de Israel. Seus templos, destruições e reconstruções estruturam parte importante da memória bíblica.",
+    "study": "Nos Evangelhos, a cidade é cenário da paixão e da proclamação da ressurreição. Apocalipse 21 transforma a imagem de Jerusalém em símbolo da comunhão definitiva com Deus. É preciso distinguir a cidade histórica e a visão escatológica."
+  },
+  {
+    "id": "belem",
+    "category": "Lugares bíblicos",
+    "title": "Belém",
+    "refs": "Rute 1:19–22; 1 Samuel 16:1–13; Miqueias 5:2; Mateus 2:1–6",
+    "context": "Belém de Judá é associada à família de Davi e à história de Rute. Sua importância bíblica é maior que sua dimensão política no período da monarquia.",
+    "study": "Miqueias conecta a pequena cidade à esperança de um governante. Mateus recupera essa tradição no relato do nascimento de Jesus; a referência une genealogia, promessa real e expectativa messiânica."
+  },
+  {
+    "id": "nazare",
+    "category": "Lugares bíblicos",
+    "title": "Nazaré",
+    "refs": "Lucas 4:16–30; Mateus 2:23; João 1:45–46",
+    "context": "Nazaré da Galileia é o ambiente em que Jesus cresce, segundo os Evangelhos. A localização contribui para a identificação pública de Jesus como nazareno.",
+    "study": "Em Lucas 4, a leitura de Isaías na sinagoga apresenta o programa de seu ministério e a resistência encontrada em sua própria terra. A pergunta de Natanael em João 1 ilustra a tensão entre origem modesta e expectativa messiânica."
+  },
+  {
+    "id": "cafarnaum",
+    "category": "Lugares bíblicos",
+    "title": "Cafarnaum",
+    "refs": "Mateus 4:12–17; Marcos 1:21–39; João 6:59",
+    "context": "Localidade próxima ao lago da Galileia, Cafarnaum funciona como cenário de ensino, cura e encontros com diferentes pessoas no ministério de Jesus.",
+    "study": "Marcos reúne atividades na sinagoga e em casas, mostrando a proximidade entre anúncio do Reino e necessidades concretas. João 6 associa a cidade ao discurso do pão da vida."
+  },
+  {
+    "id": "mar-da-galileia",
+    "category": "Lugares bíblicos",
+    "title": "Mar da Galileia",
+    "refs": "Marcos 4:35–41; Lucas 5:1–11; João 21:1–14",
+    "context": "Também chamado lago de Genesaré e mar de Tiberíades, o lago de água doce é cenário de atividades pesqueiras e deslocamentos de Jesus e seus discípulos.",
+    "study": "A travessia na tempestade e as pescas narradas pelos Evangelhos combinam contexto cotidiano e significado teológico. João 21 situa ali um encontro do Ressuscitado com os discípulos."
+  },
+  {
+    "id": "rio-jordao",
+    "category": "Lugares bíblicos",
+    "title": "Rio Jordão",
+    "refs": "Josué 3:1–17; 2 Reis 5:9–14; Mateus 3:13–17",
+    "context": "O Jordão funciona como fronteira e lugar de passagem nos relatos bíblicos. A travessia no livro de Josué recorda o tema da libertação e entrada na terra.",
+    "study": "Naamã encontra cura no rio, e João Batista realiza ali seu ministério. O batismo de Jesus associa água, identificação messiânica e declaração divina. Não se deve confundir as funções dos diferentes episódios."
+  },
+  {
+    "id": "jerico",
+    "category": "Lugares bíblicos",
+    "title": "Jericó",
+    "refs": "Josué 6:1–27; Marcos 10:46–52; Lucas 19:1–10",
+    "context": "Jericó é uma cidade da região baixa do vale do Jordão, perto das rotas que sobem para Jerusalém. O livro de Josué apresenta sua conquista como parte da entrada de Israel na terra.",
+    "study": "Os Evangelhos associam a região à cura de Bartimeu e ao encontro de Jesus com Zaqueu. A arqueologia de Jericó inclui múltiplas fases de ocupação; relacionar uma camada específica ao relato de Josué exige cuidado."
+  },
+  {
+    "id": "sinai",
+    "category": "Lugares bíblicos",
+    "title": "Sinai",
+    "refs": "Êxodo 19:1–25; Êxodo 20:1–17; 1 Reis 19:8–18",
+    "context": "O monte Sinai é o lugar da aliança e da entrega dos mandamentos na narrativa do Êxodo. A identificação geográfica exata do monte bíblico é discutida.",
+    "study": "Horebe é associado à vocação e ao retorno de Elias. Gálatas 4 emprega Sinai em uma alegoria sobre lei e promessa, uma argumentação que precisa ser lida no contexto da carta."
+  },
+  {
+    "id": "egito",
+    "category": "Lugares bíblicos",
+    "title": "Egito",
+    "refs": "Gênesis 46:1–7; Êxodo 12:31–42; Mateus 2:13–15",
+    "context": "O Egito é refúgio durante a fome na história de José e depois lugar de opressão na narrativa do Êxodo. Os textos refletem relações complexas entre Israel e uma potência regional.",
+    "study": "A saída do Egito torna-se uma memória fundadora da libertação divina. Mateus 2 aplica a Jesus uma referência de Oseias 11 sobre Israel, criando uma conexão tipológica."
+  },
+  {
+    "id": "babilonia",
+    "category": "Lugares bíblicos",
+    "title": "Babilônia",
+    "refs": "2 Reis 25:1–21; Salmos 137:1–9; Jeremias 29:1–14; Apocalipse 18:1–8",
+    "context": "A Babilônia representa o poder imperial ligado à destruição de Jerusalém e ao exílio de parte da população de Judá. Jeremias dirige orientações a comunidades que vivem longe de sua terra.",
+    "study": "Em Apocalipse, Babilônia funciona como símbolo de um sistema dominador, luxuoso e perseguidor. Muitos estudiosos relacionam a imagem ao Império Romano, sem limitar todas as leituras a esse referente histórico."
+  },
+  {
+    "id": "ninive",
+    "category": "Lugares bíblicos",
+    "title": "Nínive",
+    "refs": "Jonas 3:1–10; Naum 1:1–8; Mateus 12:41",
+    "context": "Nínive, importante centro assírio, aparece como destino da missão de Jonas e alvo do anúncio de juízo em Naum. Os livros apresentam perspectivas literárias distintas.",
+    "study": "Jonas aborda misericórdia e arrependimento de pessoas consideradas inimigas. Naum denuncia a violência imperial. A comparação evidencia que justiça e compaixão são questões centrais da literatura profética."
+  },
+  {
+    "id": "samaria",
+    "category": "Lugares bíblicos",
+    "title": "Samaria",
+    "refs": "1 Reis 16:23–24; 2 Reis 17:1–23; João 4:1–42",
+    "context": "Samaria foi capital do reino do norte e também nome de uma região. Sua queda diante da Assíria é um ponto decisivo na trajetória dos reinos israelitas.",
+    "study": "Na época do Novo Testamento, as relações entre judeus e samaritanos eram marcadas por diferenças de culto e identidade. João 4 desafia fronteiras religiosas por meio do diálogo de Jesus com uma mulher samaritana."
+  },
+  {
+    "id": "antioquia",
+    "category": "Lugares bíblicos",
+    "title": "Antioquia",
+    "refs": "Atos 11:19–26; Atos 13:1–3; Gálatas 2:11–14",
+    "context": "Antioquia da Síria, distinta de Antioquia da Pisídia, aparece como centro de uma comunidade cristã composta por pessoas de diferentes origens.",
+    "study": "Atos a relaciona à missão de Barnabé e Paulo e ao nome cristãos. Gálatas descreve um conflito sobre a convivência de judeus e gentios, ilustrando dificuldades concretas de inclusão."
+  },
+  {
+    "id": "roma",
+    "category": "Lugares bíblicos",
+    "title": "Roma",
+    "refs": "Atos 28:16–31; Romanos 1:7–17; Romanos 13:1–7",
+    "context": "Roma era centro político do império em cujo contexto se desenvolveu o cristianismo primitivo. Atos termina com Paulo anunciando o Reino na cidade.",
+    "study": "Romanos aborda questões da relação entre judeus e gentios, ética e autoridade. Textos sobre governo precisam ser comparados à crítica do poder dominador em Apocalipse, em vez de convertidos em aprovação indiscriminada de todo regime."
+  },
+  {
+    "id": "trindade",
+    "category": "Teologia e doutrinas",
+    "title": "Trindade",
+    "refs": "Deuteronômio 6:4; Mateus 28:19; João 1:1–18; 2 Coríntios 13:13",
+    "context": "A doutrina trinitária clássica afirma um só Deus em três pessoas: Pai, Filho e Espírito Santo. Ela procura articular o monoteísmo bíblico com os testemunhos sobre a ação e identidade do Filho e do Espírito.",
+    "study": "O vocabulário técnico foi desenvolvido nos debates da Igreja antiga. Niceia e Constantinopla são marcos da formulação clássica. A doutrina não ensina três deuses nem simplesmente três máscaras de uma pessoa; suas formulações devem ser distinguidas dos textos que fundamentam a interpretação."
+  },
+  {
+    "id": "cristologia",
+    "category": "Teologia e doutrinas",
+    "title": "Cristologia",
+    "refs": "João 1:1–18; Filipenses 2:5–11; Hebreus 1:1–4",
+    "context": "Cristologia investiga a identidade, missão e significado de Jesus Cristo. O Novo Testamento o apresenta como Messias, Filho, Senhor e mediador, em diferentes contextos literários.",
+    "study": "A tradição calcedoniana exprime a relação entre divindade e humanidade de Cristo em duas naturezas e uma pessoa. Há divergências históricas de terminologia entre comunidades cristãs. Estudar encarnação, cruz e ressurreição conjuntamente evita reduzir Jesus a apenas um desses aspectos."
+  },
+  {
+    "id": "pneumatologia",
+    "category": "Teologia e doutrinas",
+    "title": "Pneumatologia",
+    "refs": "Ezequiel 36:26–27; João 14:16–17; Atos 2:1–21; Gálatas 5:22–23",
+    "context": "Estuda a pessoa e a atuação do Espírito Santo. As Escrituras associam o Espírito à criação, profecia, renovação interior, testemunho e vida das comunidades.",
+    "study": "As tradições cristãs divergem sobre dons específicos e sua continuidade, bem como sobre a relação entre conversão e batismo no Espírito. Paulo distingue manifestações de dons e maturidade expressa no fruto do Espírito."
+  },
+  {
+    "id": "graca",
+    "category": "Teologia e doutrinas",
+    "title": "Graça",
+    "refs": "Efésios 2:8–10; Romanos 5:12–21; Tito 2:11–14",
+    "context": "Graça descreve o favor e a ação benevolente de Deus, especialmente em relação à salvação. Em Efésios, as boas obras aparecem como finalidade da vida renovada, não como fundamento para vanglória.",
+    "study": "As tradições reformada, arminiana, católica e ortodoxa desenvolvem diferentes modelos da iniciativa divina e da resposta humana. Em Tito, a graça também educa para uma vida responsável; não se limita ao perdão abstrato."
+  },
+  {
+    "id": "fe",
+    "category": "Teologia e doutrinas",
+    "title": "Fé",
+    "refs": "Gênesis 15:6; Romanos 4:1–25; Hebreus 11:1–40; Tiago 2:14–26",
+    "context": "A fé bíblica envolve confiança, fidelidade e resposta à ação divina. Abraão torna-se figura paradigmática por confiar na promessa em meio à incerteza.",
+    "study": "Romanos enfatiza a justificação sem pretensão de mérito; Tiago critica uma fé apenas declarada, sem cuidado concreto do próximo. A comparação exige atenção aos problemas distintos enfrentados em cada carta."
+  },
+  {
+    "id": "justificacao",
+    "category": "Teologia e doutrinas",
+    "title": "Justificação",
+    "refs": "Romanos 3:21–31; Gálatas 2:15–21; Tiago 2:21–26",
+    "context": "Justificação aborda como os seres humanos são considerados justos diante de Deus. A argumentação paulina relaciona justiça, fé, graça e a obra de Cristo.",
+    "study": "A Reforma destacou o caráter declarativo da justificação; a tradição católica enfatiza também renovação pela graça. As diferenças não se resolvem citando fragmentos isolados de Paulo ou Tiago; precisam de leitura das argumentações completas."
+  },
+  {
+    "id": "santificacao",
+    "category": "Teologia e doutrinas",
+    "title": "Santificação",
+    "refs": "Levítico 19:1–18; Romanos 6:1–14; 1 Tessalonicenses 4:1–8",
+    "context": "Santificação designa consagração a Deus e transformação da existência. No Antigo Testamento, santidade envolve culto e relações éticas; no Novo, associa-se à união com Cristo e à ação do Espírito.",
+    "study": "O crescimento não implica ausência de conflitos ou falhas. Paulo combate a ideia de usar a graça como licença para pecar. Há diferenças entre tradições sobre santificação progressiva, inteira e participação na vida divina."
+  },
+  {
+    "id": "pecado",
+    "category": "Teologia e doutrinas",
+    "title": "Pecado",
+    "refs": "Gênesis 3:1–24; Romanos 3:9–23; Romanos 5:12–21",
+    "context": "Pecado envolve transgressão, ruptura de relacionamento e poderes que escravizam. Gênesis 3 descreve desobediência e ruptura da confiança, enquanto Romanos situa judeus e gentios sob a necessidade comum de redenção.",
+    "study": "As tradições formulam de maneiras diferentes a relação entre Adão, culpa herdada e corrupção humana. O argumento de Romanos 5 não termina na queda: contrapõe Adão e Cristo, dando destaque à superabundância da graça."
+  },
+  {
+    "id": "expiacao",
+    "category": "Teologia e doutrinas",
+    "title": "Expiação",
+    "refs": "Levítico 16:1–34; Isaías 53:4–12; Romanos 3:24–26; Hebreus 9:11–28",
+    "context": "Expiação trata da superação do pecado e da restauração da relação com Deus. Os ritos israelitas fornecem parte do vocabulário empregado pelo Novo Testamento.",
+    "study": "A cruz é interpretada por diferentes modelos, como sacrifício, substituição, vitória sobre poderes e reconciliação. Esses modelos iluminam dimensões distintas dos textos e nem todos são definidos da mesma forma entre as tradições."
+  },
+  {
+    "id": "alianca",
+    "category": "Teologia e doutrinas",
+    "title": "Aliança",
+    "refs": "Gênesis 15:1–21; Êxodo 19:3–8; Jeremias 31:31–34; Hebreus 8:6–13",
+    "context": "Aliança estrutura compromissos, promessas e relações entre Deus e seu povo. As alianças bíblicas possuem contextos e sinais próprios, não sendo simplesmente contratos equivalentes.",
+    "study": "Jeremias promete renovação interior diante da crise de Israel; Hebreus interpreta a nova aliança em relação ao sacerdócio de Jesus. A continuidade e distinção entre Israel e Igreja geram diferentes sistemas teológicos."
+  },
+  {
+    "id": "reino-de-deus",
+    "category": "Teologia e doutrinas",
+    "title": "Reino de Deus",
+    "refs": "Daniel 7:13–14; Marcos 1:14–15; Lucas 11:20; Apocalipse 11:15",
+    "context": "Reino de Deus descreve primordialmente a soberania ativa de Deus. O anúncio de Jesus vincula sua proximidade ao arrependimento e a sinais de libertação.",
+    "study": "Existe uma tensão entre a manifestação presente do Reino e sua consumação futura. As parábolas do Reino exploram crescimento, espera e responsabilidade, evitando sua redução a um território ou partido político."
+  },
+  {
+    "id": "igreja",
+    "category": "Teologia e doutrinas",
+    "title": "Igreja",
+    "refs": "Atos 2:42–47; 1 Coríntios 12:12–27; Efésios 4:11–16",
+    "context": "O Novo Testamento descreve a comunidade cristã com imagens de corpo, família, povo e templo. A diversidade de membros não elimina a unidade nem torna dispensáveis as diferenças.",
+    "study": "Atos apresenta oração, ensino, partilha e comunhão. As tradições possuem modelos distintos de liderança e sacramentos. A imagem do corpo em 1 Coríntios confronta a exclusão e a competição entre membros."
+  },
+  {
+    "id": "batismo",
+    "category": "Teologia e doutrinas",
+    "title": "Batismo",
+    "refs": "Mateus 28:19–20; Atos 2:38–41; Romanos 6:3–4",
+    "context": "O batismo constitui um rito de iniciação cristã associado a arrependimento, discipulado e identificação com Cristo. Romanos 6 relaciona-o à morte e à vida renovada.",
+    "study": "Há divergências sobre batismo infantil ou de professantes, modalidade e relação com a regeneração. As explicações devem representar as tradições com precisão, distinguindo prescrições, narrativas e interpretações sacramentais."
+  },
+  {
+    "id": "ceia-do-senhor",
+    "category": "Teologia e doutrinas",
+    "title": "Ceia do Senhor",
+    "refs": "Lucas 22:14–20; 1 Coríntios 10:16–17; 1 Coríntios 11:17–34",
+    "context": "A refeição instituída por Jesus vincula pão e cálice à sua entrega e à aliança. Paulo relaciona participação na ceia à unidade comunitária.",
+    "study": "As tradições divergem acerca da presença de Cristo e da linguagem sacrificial. O contexto de 1 Coríntios 11 denuncia desigualdade e humilhação de membros pobres, mostrando que celebrar a ceia tem implicações éticas."
+  },
+  {
+    "id": "arrebatamento",
+    "category": "Profecias e escatologia",
+    "title": "Arrebatamento",
+    "refs": "1 Tessalonicenses 4:13–18; 1 Coríntios 15:51–52; Mateus 24:29–31",
+    "context": "Paulo escreve para consolar cristãos diante da morte de membros da comunidade. Descreve a ressurreição dos mortos em Cristo e a reunião dos vivos com o Senhor.",
+    "study": "Pré-tribulacionistas distinguem a reunião da Igreja de uma manifestação posterior; mesotribulacionistas e outras posições a situam em fases distintas da crise; pós-tribulacionistas a associam à vinda visível após a tribulação. A passagem de Tessalonicenses não oferece sozinha uma sequência completa."
+  },
+  {
+    "id": "grande-tribulacao",
+    "category": "Profecias e escatologia",
+    "title": "Grande tribulação",
+    "refs": "Daniel 12:1; Mateus 24:15–22; Apocalipse 7:9–17",
+    "context": "O tema reúne imagens de sofrimento, ameaça e perseverança em literatura profética e apocalíptica. Mateus 24 relaciona a crise à profanação e à expectativa da vinda do Filho do Homem.",
+    "study": "Leituras preteristas destacam a crise de Jerusalém no primeiro século; futuristas projetam parte substancial para o fim; idealistas reconhecem padrões recorrentes de sofrimento. Essas leituras podem combinar horizontes sem concordar em todos os detalhes."
+  },
+  {
+    "id": "anticristo",
+    "category": "Profecias e escatologia",
+    "title": "Anticristo",
+    "refs": "1 João 2:18–22; 1 João 4:1–3; 2 Tessalonicenses 2:1–12",
+    "context": "O termo anticristo aparece nas cartas joaninas, ligado à negação de Cristo e à presença de opositores no tempo dos leitores.",
+    "study": "A associação com o homem da iniquidade e a besta de Apocalipse é uma síntese interpretativa. Alguns sistemas a entendem como indivíduo futuro, outros como poder ou padrão de oposição. Identificar pessoas contemporâneas sem evidência textual é especulação."
+  },
+  {
+    "id": "setenta-semanas-de-daniel",
+    "category": "Profecias e escatologia",
+    "title": "Setenta semanas de Daniel",
+    "refs": "Daniel 9:1–27; Jeremias 29:10–14; Esdras 1:1–4",
+    "context": "Daniel 9 parte de uma oração sobre Jerusalém e os anos de desolação. A resposta usa períodos simbólicos relacionados ao pecado, restauração e conflito.",
+    "study": "Interpretações históricas situam a visão no contexto do Segundo Templo; leituras messiânicas a relacionam a Cristo; modelos futuristas frequentemente propõem uma última semana futura. Os pontos de partida e cálculos cronológicos variam."
+  },
+  {
+    "id": "estatua-de-daniel-2",
+    "category": "Profecias e escatologia",
+    "title": "Estátua de Daniel 2",
+    "refs": "Daniel 2:25–45; Daniel 7:1–28",
+    "context": "O sonho apresenta uma estátua de materiais distintos, destruída por uma pedra que se torna um monte. Daniel identifica a cabeça de ouro com o reino de Nabucodonosor.",
+    "study": "A identidade dos reinos seguintes é discutida: leituras tradicionais cristãs frequentemente chegam a Roma; outras distinguem Média e Pérsia e chegam ao mundo helenístico. O centro teológico é o contraste entre poder transitório e domínio divino."
+  },
+  {
+    "id": "filho-do-homem",
+    "category": "Profecias e escatologia",
+    "title": "Filho do Homem",
+    "refs": "Daniel 7:9–14; Marcos 14:61–64; Apocalipse 1:12–18",
+    "context": "A visão de Daniel descreve uma figura semelhante a um ser humano que recebe domínio diante do Ancião de Dias, em contraste com os reinos simbolizados por animais.",
+    "study": "A figura tem relação com os santos no próprio capítulo. Jesus usa a expressão Filho do Homem em múltiplos contextos, incluindo sofrimento e vindicação. Marcos 14 combina imagens de Daniel e Salmos, ligando identidade e autoridade."
+  },
+  {
+    "id": "milenio",
+    "category": "Profecias e escatologia",
+    "title": "Milênio",
+    "refs": "Apocalipse 20:1–10; Isaías 11:1–9; 1 Coríntios 15:20–28",
+    "context": "Apocalipse 20 descreve um período de mil anos em linguagem visionária, relacionado à derrota do mal e ao reinado dos santos.",
+    "study": "Pré-milenistas esperam um reinado após a volta de Cristo; amilenistas interpretam o milênio em relação ao reinado presente de Cristo; pós-milenistas esperam ampla expansão do Reino antes da consumação. Há variantes dentro de cada família."
+  },
+  {
+    "id": "juizo-final",
+    "category": "Profecias e escatologia",
+    "title": "Juízo final",
+    "refs": "Daniel 12:2; Mateus 25:31–46; Apocalipse 20:11–15",
+    "context": "Os textos sobre juízo expressam responsabilidade diante de Deus e a expectativa de que a injustiça não terá a palavra final. Mateus 25 destaca o tratamento dos vulneráveis.",
+    "study": "Apocalipse apresenta livros e imagens de tribunal. As tradições divergem sobre ordem dos acontecimentos e natureza da punição final. O propósito ético dos textos não deve ser eclipsado por esquemas cronológicos."
+  },
+  {
+    "id": "ressurreicao",
+    "category": "Profecias e escatologia",
+    "title": "Ressurreição",
+    "refs": "Daniel 12:2; João 11:25–26; 1 Coríntios 15:12–58",
+    "context": "A esperança da ressurreição atravessa o desenvolvimento da escatologia bíblica. Paulo considera a ressurreição de Cristo fundamental à esperança dos cristãos.",
+    "study": "Em 1 Coríntios 15, a transformação corporal não é simplesmente retorno à existência anterior nem mera sobrevivência da alma. A metáfora da semente expressa continuidade e transformação. A discussão deve distinguir a ressurreição de Cristo e a esperança final dos crentes."
+  },
+  {
+    "id": "nova-jerusalem",
+    "category": "Profecias e escatologia",
+    "title": "Nova Jerusalém",
+    "refs": "Isaías 65:17–25; Apocalipse 21:1–27; Apocalipse 22:1–5",
+    "context": "A Nova Jerusalém representa a renovação da criação e a habitação divina com a humanidade. O texto emprega imagens de cidade, noiva, pedras preciosas e luz.",
+    "study": "A ausência de templo na visão relaciona-se à presença de Deus e do Cordeiro. A imagem do rio e da árvore da vida retoma motivos de Gênesis e Ezequiel, vinculando início e consumação das Escrituras."
+  },
+  {
+    "id": "quatro-cavaleiros",
+    "category": "Profecias e escatologia",
+    "title": "Quatro cavaleiros",
+    "refs": "Zacarias 6:1–8; Apocalipse 6:1–8",
+    "context": "Os primeiros quatro selos apresentam cavaleiros que evocam imagens anteriores de cavalos em Zacarias. As visões expressam conquista, guerra, escassez e morte.",
+    "study": "O primeiro cavaleiro recebe interpretações variadas, incluindo conquista imperial e outras figuras. O gênero simbólico impede tratar os cavalos como descrição de acontecimentos contemporâneos automaticamente reconhecíveis. A sequência integra a abertura do livro pelo Cordeiro."
+  },
+  {
+    "id": "marca-da-besta",
+    "category": "Profecias e escatologia",
+    "title": "Marca da besta",
+    "refs": "Apocalipse 13:11–18; Apocalipse 14:9–12; Deuteronômio 6:4–9",
+    "context": "A marca aparece em uma visão de culto e coerção associados à besta. A mão e a fronte evocam linguagem de pertencimento e fidelidade encontrada em outras passagens bíblicas.",
+    "study": "A relação com sistemas imperiais e práticas de lealdade no mundo antigo é importante para a leitura. Outras escolas enfatizam uma realização futura. Nenhuma tecnologia específica atual é identificada nominalmente pelo texto; evitam-se conclusões sensacionalistas."
+  },
+  {
+    "id": "igreja-apostolica",
+    "category": "História da Igreja",
+    "title": "Igreja apostólica",
+    "refs": "Atos 2:42–47; Atos 15:1–35; 1 Coríntios 1:10–17",
+    "context": "As primeiras comunidades cristãs surgiram em contexto judaico e se expandiram para diferentes grupos do mundo mediterrâneo. Cartas e Atos registram práticas e conflitos.",
+    "study": "O encontro de Jerusalém em Atos 15 discute a inclusão dos gentios sem exigir que assumam toda a identidade ritual judaica. As comunidades não eram uniformes, e suas práticas se desenvolveram em diálogo e disputa."
+  },
+  {
+    "id": "pais-apostolicos",
+    "category": "História da Igreja",
+    "title": "Pais apostólicos",
+    "refs": "Atos 20:17–38; 1 Timóteo 3:1–13",
+    "context": "O nome designa convencionalmente autores cristãos dos primeiros séculos próximos à geração apostólica, como Clemente de Roma e Inácio de Antioquia. Seus textos ajudam a compreender a organização das comunidades.",
+    "study": "Não compõem automaticamente o cânon bíblico. São testemunhos históricos sobre ensino, liderança, culto e conflitos. A leitura em contexto evita projetar diretamente categorias denominacionais modernas sobre autores antigos."
+  },
+  {
+    "id": "concilio-de-niceia",
+    "category": "História da Igreja",
+    "title": "Concílio de Niceia",
+    "refs": "João 1:1–18; Colossenses 1:15–20; Hebreus 1:1–4",
+    "context": "Em 325, bispos reunidos em Niceia discutiram especialmente a relação entre o Filho e o Pai no contexto da controvérsia ariana. O credo afirmou a plena divindade do Filho.",
+    "study": "O debate não consistiu em inventar Jesus como figura divina, mas em formular tecnicamente interpretações já disputadas. O concílio não resolveu imediatamente todas as controvérsias nem estabeleceu sozinho todo o cânon bíblico."
+  },
+  {
+    "id": "concilio-de-constantinopla",
+    "category": "História da Igreja",
+    "title": "Concílio de Constantinopla",
+    "refs": "Mateus 28:19; João 14:16–17; Atos 5:3–4",
+    "context": "O concílio de 381 integra a história da consolidação da teologia nicena e da formulação sobre o Espírito Santo. Seu contexto inclui debates sobre a plena divindade do Espírito.",
+    "study": "O credo niceno-constantinopolitano tornou-se referência litúrgica em várias tradições. As discussões posteriores sobre sua recepção e acréscimos ao texto original contribuíram para controvérsias entre Oriente e Ocidente."
+  },
+  {
+    "id": "concilio-de-calcedonia",
+    "category": "História da Igreja",
+    "title": "Concílio de Calcedônia",
+    "refs": "João 1:14; Filipenses 2:5–11; Hebreus 4:14–16",
+    "context": "Reunido em 451, o concílio elaborou uma definição sobre Cristo que buscava afirmar sua plena humanidade e plena divindade sem separação nem confusão.",
+    "study": "A recepção não foi universal. Algumas Igrejas orientais rejeitaram a formulação, utilizando vocabulário cristológico próprio. A divergência exige distinção entre terminologia, história política e conteúdo teológico."
+  },
+  {
+    "id": "agostinho-de-hipona",
+    "category": "História da Igreja",
+    "title": "Agostinho de Hipona",
+    "refs": "Romanos 5:12–21; Efésios 2:8–10; João 17:20–23",
+    "context": "Agostinho, bispo no norte da África romana, desenvolveu reflexões sobre graça, liberdade, pecado, amor e comunidade. Confissões e A Cidade de Deus são obras centrais.",
+    "study": "Seus debates com pelagianos influenciaram fortemente o cristianismo ocidental. Católicos e protestantes o recebem de maneiras diferentes. A distinção entre suas ideias e formulações posteriores é essencial para leitura histórica."
+  },
+  {
+    "id": "reforma-protestante",
+    "category": "História da Igreja",
+    "title": "Reforma Protestante",
+    "refs": "Romanos 1:16–17; Romanos 3:21–31; Gálatas 2:16",
+    "context": "A Reforma do século XVI reuniu movimentos diversos de transformação religiosa, ligados a questões de autoridade, salvação, práticas e organização eclesiástica. Martinho Lutero foi uma figura decisiva.",
+    "study": "A Reforma não foi um movimento único: luteranos, reformados e grupos radicais divergiram em vários pontos. A renovação católica, incluindo Trento, ocorreu em diálogo e conflito com esse cenário."
+  },
+  {
+    "id": "martinho-lutero",
+    "category": "História da Igreja",
+    "title": "Martinho Lutero",
+    "refs": "Romanos 1:16–17; Gálatas 3:1–14; 1 Pedro 2:9",
+    "context": "As críticas de Lutero às indulgências, no início do século XVI, tornaram-se marco da Reforma. Sua leitura das cartas paulinas enfatizou a justiça recebida pela fé.",
+    "study": "A distinção entre lei e evangelho orienta sua teologia. As boas obras são fruto da fé, e não uma pretensão autônoma de mérito salvífico. Obras e posições de Lutero precisam ser examinadas no contexto dos debates de sua época."
+  },
+  {
+    "id": "joao-calvino",
+    "category": "História da Igreja",
+    "title": "João Calvino",
+    "refs": "Romanos 8:28–30; Efésios 1:3–14; Colossenses 3:1–17",
+    "context": "Calvino sistematizou a teologia reformada nas Institutas e em comentários bíblicos. Seu pensamento associa soberania divina, união com Cristo e vida comunitária.",
+    "study": "A predestinação ocupa parte do sistema, mas não o esgota. A tradição reformada desenvolveu formulações posteriores, que não devem ser atribuídas automaticamente a cada passagem de Calvino."
+  },
+  {
+    "id": "john-wesley",
+    "category": "História da Igreja",
+    "title": "John Wesley",
+    "refs": "Gálatas 5:22–23; Filipenses 2:12–13; 1 João 4:7–21",
+    "context": "Wesley foi uma figura central do movimento metodista do século XVIII. Sua pregação destacou a graça divina, a responsabilidade humana e a transformação da vida cristã.",
+    "study": "Sua compreensão de perfeição cristã refere-se especialmente à maturidade no amor a Deus e ao próximo, não a onisciência ou ausência de limitações humanas. O movimento metodista valorizou organização comunitária e práticas de discipulado."
+  },
+  {
+    "id": "manuscritos-do-mar-morto",
+    "category": "Arqueologia e manuscritos",
+    "title": "Manuscritos do Mar Morto",
+    "refs": "Isaías 40:1–11; Salmos 22:1–31",
+    "context": "Descobertos em cavernas na região de Qumran e arredores a partir de 1947, os manuscritos incluem textos bíblicos e outros escritos judaicos antigos. A coleção registra práticas de cópia e diferentes tradições textuais.",
+    "study": "Sua comparação com manuscritos posteriores ilumina a transmissão das Escrituras. As variantes precisam de análise individual; a coleção não comprova automaticamente os acontecimentos narrados em cada livro.",
+    "source": "https://dss.collections.imj.org.il/"
+  },
+  {
+    "id": "grande-rolo-de-isaias",
+    "category": "Arqueologia e manuscritos",
+    "title": "Grande Rolo de Isaías",
+    "refs": "Isaías 2:1–5; Isaías 53:1–12",
+    "context": "Um dos manuscritos descobertos em Qumran, o grande rolo contém o livro de Isaías em uma forma antiga e amplamente preservada. Sua extensão permite comparações ao longo de todo o livro.",
+    "study": "É um testemunho valioso para crítica textual, mas não é o autógrafo do profeta. Diferenças ortográficas, de palavras e de correções são estudadas em relação a outras testemunhas.",
+    "source": "https://www.imj.org.il/en/exhibitions/voice-desert"
+  },
+  {
+    "id": "estela-de-tel-da",
+    "category": "Arqueologia e manuscritos",
+    "title": "Estela de Tel Dã",
+    "refs": "2 Samuel 7:8–16; 1 Reis 12:16–24",
+    "context": "Os fragmentos de inscrição aramaica de Tel Dã pertencem ao ambiente de conflitos entre reinos do Levante. Uma leitura amplamente aceita identifica a expressão casa de Davi.",
+    "study": "Essa referência é importante para o debate histórico sobre a dinastia davídica. Não determina por si mesma a extensão de um reino unido nem confirma todos os episódios biográficos de Davi.",
+    "source": "https://www.imj.org.il/"
+  },
+  {
+    "id": "cilindro-de-ciro",
+    "category": "Arqueologia e manuscritos",
+    "title": "Cilindro de Ciro",
+    "refs": "Esdras 1:1–4; Isaías 45:1–7",
+    "context": "O cilindro é uma inscrição real babilônica ligada à conquista persa por Ciro. Apresenta sua autoridade em linguagem religiosa do ambiente mesopotâmico.",
+    "study": "O documento ajuda a contextualizar políticas imperiais de restauração, mas não contém o decreto de Esdras dirigido a Judá. A comparação histórica deve evitar afirmar que os dois textos são o mesmo documento.",
+    "source": "https://www.britishmuseum.org/"
+  },
+  {
+    "id": "relevos-de-laquis",
+    "category": "Arqueologia e manuscritos",
+    "title": "Relevos de Laquis",
+    "refs": "2 Reis 18:13–17; 2 Crônicas 32:1–8",
+    "context": "Os relevos assírios representam a campanha de Senaqueribe contra Laquis, registrando visualmente a perspectiva do poder imperial. A cidade também aparece nos relatos bíblicos.",
+    "study": "A comparação de fontes ajuda a situar a pressão assíria sobre Judá. Um relevo real é uma peça de propaganda, não uma fotografia neutra dos acontecimentos; seus detalhes devem ser analisados junto a outras evidências.",
+    "source": "https://www.britishmuseum.org/"
+  },
+  {
+    "id": "inscricao-de-siloe",
+    "category": "Arqueologia e manuscritos",
+    "title": "Inscrição de Siloé",
+    "refs": "2 Reis 20:20; 2 Crônicas 32:30; João 9:7",
+    "context": "A inscrição de Siloé descreve o encontro de equipes responsáveis pela abertura de um túnel de água em Jerusalém. É um testemunho relevante da escrita hebraica antiga e da infraestrutura urbana.",
+    "study": "O túnel costuma ser relacionado aos preparativos de defesa de Judá. A inscrição não nomeia o rei, e a associação cronológica requer confronto com outras evidências. A referência de João diz respeito ao tanque, não diretamente à inscrição.",
+    "source": "https://www.imj.org.il/"
+  },
+  {
+    "id": "pedra-de-pilatos",
+    "category": "Arqueologia e manuscritos",
+    "title": "Pedra de Pilatos",
+    "refs": "Mateus 27:11–26; João 19:1–16",
+    "context": "Uma inscrição encontrada em Cesareia Marítima registra o nome de Pôncio Pilatos e seu cargo romano na Judeia. Ela oferece evidência material de uma autoridade mencionada nos Evangelhos.",
+    "study": "A peça esclarece o contexto administrativo da Judeia romana. Não contém um relato do julgamento de Jesus; identificar um agente histórico não demonstra cada acontecimento narrado a seu respeito.",
+    "source": "https://www.imj.org.il/"
+  },
+  {
+    "id": "codice-sinaitico",
+    "category": "Arqueologia e manuscritos",
+    "title": "Códice Sinaítico",
+    "refs": "João 1:1–18; Marcos 16:1–8",
+    "context": "O Códice Sinaítico é um manuscrito bíblico grego antigo em formato de códice. Sua história material inclui diferentes copistas, correções e dispersão de folhas entre instituições.",
+    "study": "É importante para comparar testemunhos do texto bíblico. A presença ou ausência de passagens precisa ser examinada em relação ao conjunto dos manuscritos, à tradição textual e a explicações de transmissão.",
+    "source": "https://www.codexsinaiticus.org/"
+  },
+  {
+    "id": "codice-vaticano",
+    "category": "Arqueologia e manuscritos",
+    "title": "Códice Vaticano",
+    "refs": "Lucas 1:1–4; 2 Timóteo 3:14–17",
+    "context": "O Códice Vaticano é uma importante testemunha manuscrita antiga do texto bíblico grego, preservada na Biblioteca Vaticana. Como outros códices, permite estudar o trabalho dos copistas.",
+    "study": "Sua antiguidade e características textuais têm relevância na crítica textual, mas nenhum manuscrito isolado resolve todas as variantes. A comparação entre testemunhas é parte do trabalho editorial.",
+    "source": "https://digi.vatlib.it/"
+  },
+  {
+    "id": "ceramica-e-estratigrafia",
+    "category": "Arqueologia e manuscritos",
+    "title": "Cerâmica e estratigrafia",
+    "refs": "Jeremias 18:1–6; Jeremias 19:1–11",
+    "context": "A cerâmica é um vestígio frequente em escavações do antigo Oriente Próximo. Mudanças de formato e fabricação ajudam pesquisadores a comparar fases de ocupação de sítios.",
+    "study": "A estratigrafia investiga a sequência de depósitos e contextos. Objetos de camadas diferentes não devem ser associados sem argumentos. A datação de um sítio combina diversos métodos, em vez de depender de um versículo ou de uma peça isolada.",
+    "source": "https://www.metmuseum.org/"
+  },
+  {
+    "id": "bereshit",
+    "category": "Hebraico e grego",
+    "title": "Bereshit — בראשית",
+    "refs": "Gênesis 1:1–5; João 1:1–3",
+    "context": "Bereshit é a palavra hebraica que dá nome tradicional ao livro de Gênesis. É associada à abertura do relato da criação e à ideia de começo.",
+    "study": "Há discussões gramaticais sobre como traduzir a construção inicial de Gênesis. A relação com João 1 constitui uma conexão literária e teológica importante, mas os dois textos pertencem a idiomas e contextos diferentes."
+  },
+  {
+    "id": "ruach",
+    "category": "Hebraico e grego",
+    "title": "Ruach — רוח",
+    "refs": "Gênesis 1:2; Ezequiel 37:1–14; Joel 2:28–29",
+    "context": "Ruach possui um campo semântico que abrange vento, sopro e espírito. O significado específico depende da construção gramatical e do contexto da passagem.",
+    "study": "Ezequiel 37 explora múltiplas dimensões da palavra na visão dos ossos secos. Não é adequado substituir todas as ocorrências por Espírito Santo automaticamente; cada ocorrência deve ser interpretada em sua função narrativa."
+  },
+  {
+    "id": "shalom",
+    "category": "Hebraico e grego",
+    "title": "Shalom — שלום",
+    "refs": "Números 6:24–26; Isaías 9:6–7; Jeremias 29:7",
+    "context": "Shalom pode expressar paz, bem-estar, integridade ou segurança. Seu alcance ultrapassa em vários contextos a mera ausência de conflito.",
+    "study": "A bênção sacerdotal associa paz à presença favorável de Deus, enquanto Jeremias orienta os exilados a buscar o bem da cidade. Não há uma única tradução adequada a todos os usos."
+  },
+  {
+    "id": "hesed",
+    "category": "Hebraico e grego",
+    "title": "Hesed — חסד",
+    "refs": "Êxodo 34:6–7; Salmos 136:1–26; Miqueias 6:8",
+    "context": "Hesed frequentemente expressa bondade, lealdade e amor demonstrado em relações. Aparece no vocabulário da aliança, da misericórdia e do cuidado.",
+    "study": "O refrão de Salmos 136 descreve a bondade divina ao longo da história. A palavra possui usos humanos e divinos; não deve ser tratada como termo técnico com um significado invariável."
+  },
+  {
+    "id": "torah",
+    "category": "Hebraico e grego",
+    "title": "Torah — תורה",
+    "refs": "Deuteronômio 6:4–9; Salmos 119:97–105; Provérbios 1:8",
+    "context": "Torah significa instrução ou ensino e pode designar a lei mosaica ou orientações particulares. Também é nome tradicional dos cinco primeiros livros bíblicos.",
+    "study": "A tradução lei pode ser adequada, mas não comunica todo o campo de instrução familiar, cultual e comunitária. Salmos 119 apresenta a Torah como objeto de amor e meditação."
+  },
+  {
+    "id": "logos",
+    "category": "Hebraico e grego",
+    "title": "Logos — λόγος",
+    "refs": "João 1:1–18; João 17:17; Hebreus 4:12",
+    "context": "Logos pode significar palavra, mensagem, discurso ou razão conforme o contexto. João emprega o termo no prólogo para apresentar o Verbo relacionado a Deus e à criação.",
+    "study": "O uso no prólogo deve ser lido à luz do conjunto do Evangelho e de temas judaicos de palavra e sabedoria divina. Nem toda ocorrência de logos designa pessoalmente Jesus."
+  },
+  {
+    "id": "agape",
+    "category": "Hebraico e grego",
+    "title": "Agape — ἀγάπη",
+    "refs": "1 Coríntios 13:1–13; João 13:34–35; 1 João 4:7–21",
+    "context": "Agape é um substantivo grego que designa amor. No Novo Testamento, destaca-se em textos sobre o amor de Deus e o compromisso mútuo dos cristãos.",
+    "study": "Não é necessário postular uma separação rígida entre todos os termos gregos para amor. O contexto revela o tipo de ação descrita; 1 Coríntios 13 caracteriza o amor por atitudes, não apenas por sentimentos."
+  },
+  {
+    "id": "pistis",
+    "category": "Hebraico e grego",
+    "title": "Pistis — πίστις",
+    "refs": "Romanos 3:21–31; Gálatas 5:22–23; Hebreus 11:1–6",
+    "context": "Pistis pode expressar fé, confiança ou fidelidade. O contexto e as relações sintáticas orientam a escolha de tradução.",
+    "study": "Debates sobre certas construções relacionadas à fé de Cristo discutem a relação entre confiança em Cristo e sua fidelidade. A análise linguística precisa ser acompanhada pelo argumento teológico da passagem."
+  },
+  {
+    "id": "metanoia",
+    "category": "Hebraico e grego",
+    "title": "Metanoia — μετάνοια",
+    "refs": "Mateus 3:8; Marcos 1:15; Atos 2:38",
+    "context": "Metanoia é normalmente traduzida por arrependimento e envolve mudança de disposição e orientação. No anúncio do Reino, está relacionada a uma resposta transformadora.",
+    "study": "A etimologia não é suficiente para definir a palavra em todas as passagens. João Batista associa arrependimento a frutos concretos e Jesus o relaciona à fé no evangelho."
+  },
+  {
+    "id": "apokalypsis",
+    "category": "Hebraico e grego",
+    "title": "Apokalypsis — ἀποκάλυψις",
+    "refs": "Romanos 16:25–27; Gálatas 1:12; Apocalipse 1:1",
+    "context": "Apokalypsis significa revelação ou desvelamento. O título do Apocalipse aponta para aquilo que é tornado conhecido, não simplesmente para catástrofe.",
+    "study": "A literatura apocalíptica usa visões, símbolos e interpretação celeste para apresentar dimensões da história. O contexto orienta a identificação de metáforas, referências anteriores e expectativas futuras."
+  },
+  {
+    "id": "pascoa",
+    "category": "Costumes e cultura",
+    "title": "Páscoa",
+    "refs": "Êxodo 12:1–28; Lucas 22:7–20; 1 Coríntios 5:7–8",
+    "context": "A Páscoa israelita recorda a libertação do Egito. O relato de Êxodo descreve sinais domésticos, refeição e memória transmitida às gerações seguintes.",
+    "study": "Os Evangelhos relacionam a morte de Jesus ao horizonte pascal, embora apresentem questões de cronologia. Paulo utiliza linguagem pascal para falar de Cristo e da renovação da comunidade."
+  },
+  {
+    "id": "pentecostes",
+    "category": "Costumes e cultura",
+    "title": "Pentecostes",
+    "refs": "Levítico 23:15–22; Deuteronômio 16:9–12; Atos 2:1–21",
+    "context": "A festa das Semanas integra o calendário de Israel e celebra a colheita. Pentecostes é seu nome grego associado à contagem de cinquenta dias.",
+    "study": "Atos 2 situa a descida do Espírito nessa ocasião, quando Jerusalém recebia peregrinos de diferentes origens. A conexão cristã não elimina o significado agrícola e religioso da festa judaica."
+  },
+  {
+    "id": "festa-dos-tabernaculos",
+    "category": "Costumes e cultura",
+    "title": "Festa dos Tabernáculos",
+    "refs": "Levítico 23:33–43; Neemias 8:13–18; João 7:37–39",
+    "context": "A festa das Cabanas, ou Sucot, conjuga alegria da colheita e memória da experiência de Israel fora de habitações permanentes. Neemias descreve sua celebração após a leitura da lei.",
+    "study": "João 7 associa ensinamentos de Jesus ao cenário da festa. A análise precisa distinguir o significado da celebração judaica da interpretação cristã da água e do Espírito."
+  },
+  {
+    "id": "dia-da-expiacao",
+    "category": "Costumes e cultura",
+    "title": "Dia da Expiação",
+    "refs": "Levítico 16:1–34; Levítico 23:26–32; Hebreus 9:6–14",
+    "context": "O Dia da Expiação reúne ritos anuais de purificação do santuário e do povo. Levítico descreve o papel do sumo sacerdote, a confissão e os animais sacrificiais.",
+    "study": "Hebreus interpreta esse sistema como contraste e preparação para a obra de Cristo. Compreender a lógica ritual original evita reduzir cada elemento a correspondências alegóricas arbitrárias."
+  },
+  {
+    "id": "circuncisao",
+    "category": "Costumes e cultura",
+    "title": "Circuncisão",
+    "refs": "Gênesis 17:9–14; Deuteronômio 10:16; Atos 15:1–29; Romanos 2:28–29",
+    "context": "A circuncisão aparece como sinal da aliança abraâmica e marca importante da identidade judaica. Os profetas e a Torah também usam a imagem da circuncisão do coração.",
+    "study": "A questão da exigência do rito a gentios convertidos torna-se central em Atos e nas cartas paulinas. O debate diz respeito à pertença e à aliança, não implica desprezo pela prática judaica em seu próprio contexto."
+  },
+  {
+    "id": "sabado",
+    "category": "Costumes e cultura",
+    "title": "Sábado",
+    "refs": "Êxodo 20:8–11; Deuteronômio 5:12–15; Marcos 2:23–28",
+    "context": "O descanso sabático relaciona-se à criação em Êxodo e à libertação da servidão em Deuteronômio. O mandamento inclui descanso para outros membros da casa.",
+    "study": "Os Evangelhos registram controvérsias sobre ações permitidas no sábado. As tradições cristãs divergem quanto à observância do sábado e do domingo; convém distinguir mandamento, cumprimento e desenvolvimento histórico do culto."
+  },
+  {
+    "id": "hospitalidade",
+    "category": "Costumes e cultura",
+    "title": "Hospitalidade",
+    "refs": "Gênesis 18:1–8; Lucas 10:25–37; Hebreus 13:1–2",
+    "context": "A hospitalidade assume importância em sociedades nas quais viajar envolvia riscos e acesso limitado a hospedagem. Receber estrangeiros e visitantes podia implicar proteção e partilha.",
+    "study": "A Bíblia associa acolhimento à responsabilidade moral. A parábola do samaritano amplia a pergunta sobre quem é o próximo, enquanto Hebreus incentiva a memória de exemplos anteriores de hospitalidade."
+  },
+  {
+    "id": "resgatador-familiar",
+    "category": "Costumes e cultura",
+    "title": "Resgatador familiar",
+    "refs": "Levítico 25:25; Rute 4:1–17; Jó 19:25",
+    "context": "O resgatador familiar, frequentemente associado ao hebraico goel, podia defender interesses de parentes vulneráveis, como a recuperação de propriedade. Rute apresenta um processo público de decisão.",
+    "study": "As leis e narrativas possuem circunstâncias distintas; nem todas as obrigações são exercidas da mesma forma. A linguagem de redenção na teologia bíblica se enriquece quando o contexto jurídico e familiar é considerado."
+  },
+  {
+    "id": "sinagoga",
+    "category": "Costumes e cultura",
+    "title": "Sinagoga",
+    "refs": "Lucas 4:16–22; Marcos 1:21–28; Atos 17:1–4",
+    "context": "As sinagogas funcionavam como espaços de reunião, leitura das Escrituras, ensino e vida comunitária judaica. Sua origem e desenvolvimento histórico envolvem diferentes períodos e locais.",
+    "study": "Jesus e Paulo aparecem ensinando em sinagogas, demonstrando a relação do cristianismo primitivo com suas raízes judaicas. A sinagoga não é simplesmente equivalente ao templo de Jerusalém, que possuía funções sacrificiais específicas."
+  },
+  {
+    "id": "sacrificios-israelitas",
+    "category": "Costumes e cultura",
+    "title": "Sacrifícios israelitas",
+    "refs": "Levítico 1:1–17; Levítico 4:1–35; Levítico 7:11–21; Hebreus 10:1–14",
+    "context": "O culto israelita inclui diferentes modalidades de ofertas, como holocaustos, ofertas de comunhão e ritos de purificação. Seus objetivos variavam entre dedicação, ação de graças, comunhão e tratamento de impureza ou pecado.",
+    "study": "O Novo Testamento reaproveita parte desse vocabulário ao interpretar a entrega de Jesus e a vida de culto. É preciso examinar cada modalidade antes de supor que todos os sacrifícios tinham uma única finalidade."
+  }
+]

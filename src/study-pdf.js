@@ -1,5 +1,5 @@
 // Gerador local de PDF A4, sem dependências ou serviços externos.
-export function makeStudyPdf(title, blocks) {
+export function makeStudyPdf(title, blocks, sectionLabel='ESTUDOS ENTRE OS TESTAMENTOS') {
   const W=595,H=842,margin=48,limit=W-2*margin;
   const cp={0x2013:150,0x2014:151,0x2018:145,0x2019:146,0x201c:147,0x201d:148,0x2022:149,0x2026:133,0x20ac:128,0x0152:140,0x0153:156};
   function hex(s){return Array.from(s.normalize('NFC'),ch=>{const n=ch.codePointAt(0);return (cp[n]??(n>=32&&n<=255?n:63)).toString(16).padStart(2,'0')}).join('')}
@@ -8,7 +8,7 @@ export function makeStudyPdf(title, blocks) {
   function wrap(s,size,bold){let lines=[],line='';for(const word of s.replace(/\s+/g,' ').trim().split(' ')){if(!word)continue;const next=line?line+' '+word:word;if(width(next,size,bold)>limit&&line){lines.push(line);line=word}else line=next;if(width(line,size,bold)>limit){let piece='';for(const ch of line){if(width(piece+ch,size,bold)>limit){lines.push(piece);piece=ch}else piece+=ch}line=piece}}if(line)lines.push(line);return lines}
   const pages=[];let cmds=[],y=0;
   function draw(s,size,bold,color,x=margin,at=y){cmds.push(`BT /${bold?'F2':'F1'} ${size} Tf ${color} rg 1 0 0 1 ${x} ${at} Tm <${hex(s)}> Tj ET`)}
-  function newPage(){if(cmds.length)pages.push(cmds);cmds=[];draw('BÍBLIA REVELADA  |  ESTUDOS ENTRE OS TESTAMENTOS',10,true,'0.50 0.35 0.12',margin,H-36);cmds.push(`0.78 0.66 0.42 RG 0.8 w ${margin} ${H-46} m ${W-margin} ${H-46} l S`);y=H-73}
+  function newPage(){if(cmds.length)pages.push(cmds);cmds=[];draw('BÍBLIA REVELADA  |  '+sectionLabel,10,true,'0.50 0.35 0.12',margin,H-36);cmds.push(`0.78 0.66 0.42 RG 0.8 w ${margin} ${H-46} m ${W-margin} ${H-46} l S`);y=H-73}
   function ensure(n){if(y-n<55)newPage()}
   function paragraph(s,size=11,bold=false,color='0.12 0.16 0.22',leading=16){for(const line of wrap(s,size,bold)){ensure(leading);draw(line,size,bold,color);y-=leading}y-=8}
   newPage();paragraph(title,23,true,'0.12 0.16 0.22',29);
